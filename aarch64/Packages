@@ -1,0 +1,13 @@
+Package: rish
+Version: 1.1-2-1
+Architecture: aarch64
+Maintainer: Custom Maintainer <no@mail.com>
+Installed-Size: 48
+Depends: unzip
+Filename: ./rish_1.1-2-1_aarch64.deb
+Size: 2624
+MD5sum: c23c7683539eb591a76cefd6b5b9d623
+SHA1: bbf9bf966f3d346b2675da892cf208aac0ecfa21
+SHA256: e41e3137307a9e65e22e40d795d604cc7258322387336bab72ceca82c7b77430
+Description: FIXME:Add description
+
